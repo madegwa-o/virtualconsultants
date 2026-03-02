@@ -1,0 +1,19 @@
+2026-02-24 09:05:10 - Booking Saved to DB - {"booking_ref":"VTA202602243191","id":1}
+2026-02-24 09:05:10 - Failed to get access token - {"http_code":400}
+2026-02-24 09:05:51 - Booking Saved to DB - {"booking_ref":"VTA202602241144","id":2}
+2026-02-24 09:05:51 - Failed to get access token - {"http_code":400}
+2026-02-24 09:12:33 - Booking Saved to DB - {"booking_ref":"VTA202602247469","id":3}
+2026-02-24 09:12:33 - Failed to get access token - {"http_code":400}
+2026-02-24 09:12:55 - Booking Saved to DB - {"booking_ref":"VTA202602245701","id":4}
+2026-02-24 15:10:52 | Booking Saved | {"ref":"VTA202602242E23","service":"transactional"}
+2026-02-24 15:12:47 | Booking Saved | {"ref":"VTA2026022469B2","service":"transactional"}
+2026-02-24 15:13:22 | Booking Saved | {"ref":"VTA2026022479E4","service":"consultation"}
+2026-02-24 15:13:23 | STK Push Request | {"BusinessShortCode":"174379","Password":"MTc0Mzc5YmZiMjc5ZjlhYTliZGJjZjE1OGU5N2RkNzFhNDY3Y2QyZTBjODkzMDU5YjEwZjc4ZTZiNzJhZGExZWQyYzkxOTIwMjYwMjI0MTUxMzIz","Timestamp":"20260224151323","TransactionType":"CustomerBuyGoodsOnline","Amount":3000,"PartyA":"254769956286","PartyB":"174379","PhoneNumber":"254769956286","CallBackURL":"https:\/\/studied-repulsedly-denny.ngrok-free.dev\/callback.php","AccountReference":"VTA202602247","TransactionDesc":"Consult"}
+2026-02-24 15:13:23 | STK Push Response | {"http_code":400,"response":"{\n                    \"requestId\":\"aef9-409a-9ca8-a2808e1f3a7936919\",\n                    \"errorCode\": \"400.002.02\",\n                    \"errorMessage\": \"Bad Request - Invalid TransactionType\"\n                }\n            "}
+2026-02-24 15:33:27 | Booking Saved | {"ref":"VTA2026022472B2","service":"discovery"}
+2026-02-24 15:33:37 | STK Push Request | {"BusinessShortCode":"174379","Password":"MTc0Mzc5YmZiMjc5ZjlhYTliZGJjZjE1OGU5N2RkNzFhNDY3Y2QyZTBjODkzMDU5YjEwZjc4ZTZiNzJhZGExZWQyYzkxOTIwMjYwMjI0MTUzMzM3","Timestamp":"20260224153337","TransactionType":"CustomerPayBillOnline","Amount":500,"PartyA":"254769956286","PartyB":"174379","PhoneNumber":"254769956286","CallBackURL":"https:\/\/studied-repulsedly-denny.ngrok-free.dev\/SamBookingPage\/callback.php","AccountReference":"VTA202602247","TransactionDesc":"DiscovCall"}
+2026-02-24 15:33:54 | STK Push Response | {"http_code":200,"response":"{\n            \"MerchantRequestID\":\"aef9-409a-9ca8-a2808e1f3a7937089\",\n            \"CheckoutRequestID\":\"ws_CO_24022026173345161769956286\",\n            \"ResponseCode\": \"0\",\n            \"ResponseDescription\":\"Success. Request accepted for processing\",\n            \"CustomerMessage\":\"Success. Request accepted for processing\"\n        }\n        "}
+2026-02-24 18:54:28 | Booking Saved | {"ref":"VTA202602246D82","service":"consultation"}
+2026-02-24 18:54:29 | STK Push Request | {"BusinessShortCode":"174379","Password":"MTc0Mzc5YmZiMjc5ZjlhYTliZGJjZjE1OGU5N2RkNzFhNDY3Y2QyZTBjODkzMDU5YjEwZjc4ZTZiNzJhZGExZWQyYzkxOTIwMjYwMjI0MTg1NDI5","Timestamp":"20260224185429","TransactionType":"CustomerPayBillOnline","Amount":3000,"PartyA":"254769956286","PartyB":"174379","PhoneNumber":"254769956286","CallBackURL":"https:\/\/studied-repulsedly-denny.ngrok-free.dev\/SamBookingPage\/callback.php","AccountReference":"VTA202602246","TransactionDesc":"Consult"}
+2026-02-24 18:54:35 | STK Push Response | {"http_code":200,"response":"{\n            \"MerchantRequestID\":\"a09d-40ff-a1fe-3732a7c58a8211755\",\n            \"CheckoutRequestID\":\"ws_CO_24022026205429707769956286\",\n            \"ResponseCode\": \"0\",\n            \"ResponseDescription\":\"Success. Request accepted for processing\",\n            \"CustomerMessage\":\"Success. Request accepted for processing\"\n        }\n        "}
+2026-02-24 18:55:27 | Booking Saved | {"ref":"VTA20260224C8E4","service":"transactional"}

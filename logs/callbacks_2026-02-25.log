@@ -1,0 +1,25 @@
+2026-02-25 05:24:54 - {"Body":{"stkCallback":{"MerchantRequestID":"6675-449f-a524-38ffea4c91606635","CheckoutRequestID":"ws_CO_25022026072443549769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FPHR"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225072450},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+Payment processed: UBPPV7FPHR
+2026-02-25 05:27:11 - {"Body":{"stkCallback":{"MerchantRequestID":"6675-449f-a524-38ffea4c91606649","CheckoutRequestID":"ws_CO_25022026072659286769956286","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+2026-02-25 05:33:34 - {"Body":{"stkCallback":{"MerchantRequestID":"aef9-409a-9ca8-a2808e1f3a7944266","CheckoutRequestID":"ws_CO_25022026073322312769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FR1Y"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225073329},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7FR1Y | Booking: VTA2026022598CD | Transaction ID: UBPPV7FR1Y
+Payment processed: UBPPV7FR1Y
+2026-02-25 05:43:40 - {"Body":{"stkCallback":{"MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a8217172","CheckoutRequestID":"ws_CO_25022026074326359769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FJPQ"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225074336},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7FJPQ | Booking: VTA202602259604 | Transaction ID: UBPPV7FJPQ
+Payment processed: UBPPV7FJPQ
+2026-02-25 05:46:12 - {"Body":{"stkCallback":{"MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a8217193","CheckoutRequestID":"ws_CO_25022026074557812769956286","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+2026-02-25 05:50:35 - {"Body":{"stkCallback":{"MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a8217216","CheckoutRequestID":"ws_CO_25022026075018024769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FPQO"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225075032},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7FPQO | Booking: VTA20260225ADB0 | Transaction ID: UBPPV7FPQO
+Payment processed: UBPPV7FPQO
+2026-02-25 07:08:22 - {"Body":{"stkCallback":{"MerchantRequestID":"a260-4f92-81ff-d3b0ce0ca6a24511","CheckoutRequestID":"ws_CO_25022026090812636769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FTLG"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225090819},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7FTLG | Booking: VTA20260225FDCA | Transaction ID: UBPPV7FTLG
+Payment processed: UBPPV7FTLG
+2026-02-25 07:13:27 - {"Body":{"stkCallback":{"MerchantRequestID":"6675-449f-a524-38ffea4c91608374","CheckoutRequestID":"ws_CO_25022026091317479769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7FSBS"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225091324},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7FSBS | Booking: VTA2026022571C7 | Transaction ID: UBPPV7FSBS
+Payment processed: UBPPV7FSBS
+2026-02-25 09:40:41 - {"Body":{"stkCallback":{"MerchantRequestID":"edfa-4b08-95e3-1901e546095e620","CheckoutRequestID":"ws_CO_25022026114037724769956286","ResultCode":2002,"ResultDesc":"Failed. The Agent number and Store number entered do not match."}}}
+2026-02-25 09:41:24 - {"Body":{"stkCallback":{"MerchantRequestID":"8a04-44bd-9344-6e08f9ee736311094","CheckoutRequestID":"ws_CO_25022026114119315769956286","ResultCode":2002,"ResultDesc":"Failed. The Agent number and Store number entered do not match."}}}
+2026-02-25 09:42:41 - {"Body":{"stkCallback":{"MerchantRequestID":"b936-4fd9-b49c-6ab090d0715f1488","CheckoutRequestID":"ws_CO_25022026114237773769956286","ResultCode":2029,"ResultDesc":"Failed due to an unresolved reason type."}}}
+2026-02-25 12:08:09 - {"Body":{"stkCallback":{"MerchantRequestID":"a260-4f92-81ff-d3b0ce0ca6a27656","CheckoutRequestID":"ws_CO_25022026140758145769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBPPV7GK1H"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260225140805},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+SUCCESS: UBPPV7GK1H | Booking: VTA20260225237F | Transaction ID: UBPPV7GK1H
+Payment processed: UBPPV7GK1H

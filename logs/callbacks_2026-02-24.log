@@ -1,0 +1,5 @@
+2026-02-24 15:26:06 - 
+2026-02-24 15:26:17 - {"Body":{"stkCallback":{"MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a829951","CheckoutRequestID":"ws_CO_24022026172607818769956286","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"UBOPV7DY2N"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20260224172616},{"Name":"PhoneNumber","Value":254769956286}]}}}}
+Payment processed: UBOPV7DY2N
+2026-02-24 15:33:54 - {"Body":{"stkCallback":{"MerchantRequestID":"aef9-409a-9ca8-a2808e1f3a7937089","CheckoutRequestID":"ws_CO_24022026173345161769956286","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+2026-02-24 18:54:48 - {"Body":{"stkCallback":{"MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a8211755","CheckoutRequestID":"ws_CO_24022026205429707769956286","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}

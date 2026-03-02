@@ -1,0 +1,15 @@
+# Set index.php as default directory index
+DirectoryIndex index.php index.html
+
+# Rewrite rules
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Redirect index.html to index.php
+    RewriteCond %{THE_REQUEST} /index\.html [NC]
+    RewriteRule ^index\.html$ index.php [L,R=301]
+    
+    # Redirect root to index.php
+    RewriteCond %{REQUEST_URI} ^/$
+    RewriteRule ^$ index.php [L]
+</IfModule>
